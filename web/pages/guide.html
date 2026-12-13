@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng – {{SITE_NAME}}</title>
+<meta name="description" content="Hướng dẫn cài đặt, vận hành và sử dụng phần mềm DACOPO dành cho người không biết lập trình.">
+<link rel="icon" href="/shared/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/shared/fonts/fonts.css">
+<link rel="stylesheet" href="/shared/css/style.css">
+</head>
+<body data-page="guide">
+<div id="header" class="site-header" style="height:72px"></div>
+<main id="main-guide">
+  <section class="hero" style="padding:46px 0 40px"><span class="blob b1"></span><span class="blob b2"></span>
+    <div class="container" style="position:relative;z-index:1">
+      <span class="eyebrow"><i>Dễ dùng</i> Không cần biết lập trình</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.8rem)">Hướng dẫn vận hành <span class="hl">{{SITE_NAME}}</span></h1>
+      <p class="lead">Mọi thứ bạn cần để cài đặt, đăng phòng, quản lý khách hàng và sao lưu dữ liệu – giải thích từng bước bằng ngôn ngữ đơn giản.</p>
+    </div>
+  </section>
+
+  <div class="container guide-layout" style="padding-bottom:40px">
+    <nav class="toc" aria-label="Mục lục">
+      <b style="display:block;padding:0 10px 8px">Mục lục</b>
+      <a href="#tong-quan">1. Phần mềm gồm những gì?</a>
+      <a href="#cai-dat">2. Cài đặt lần đầu</a>
+      <a href="#khoi-dong">3. Mở & tắt phần mềm hằng ngày</a>
+      <a href="#dang-nhap">4. Đăng nhập & đổi mật khẩu</a>
+      <a href="#cai-dat-web">5. Điền thông tin công ty</a>
+      <a href="#dang-tin">6. Thêm phòng mới</a>
+      <a href="#hinh-anh">7. Mẹo chụp & tải hình ảnh</a>
+      <a href="#quan-ly-tin">8. Giỏ hàng phòng</a>
+      <a href="#dang-bai">9. Tạo bài đăng & tin gửi khách</a>
+      <a href="#sale">10. Nhân viên sale & đăng hội nhóm</a>
+      <a href="#du-an">11. Quản lý theo dự án</a>
+      <a href="#nhap-excel">12. Nhập / xuất Excel & Zalo</a>
+      <a href="#khach-hang">13. Xử lý khách liên hệ</a>
+      <a href="#danh-muc">14. Danh mục & tiện ích</a>
+      <a href="#dien-thoai">15. Dùng trên điện thoại</a>
+      <a href="#sao-luu">16. Sao lưu & chuyển máy</a>
+      <a href="#su-co">17. Xử lý sự cố thường gặp</a>
+      <a href="#tro-ly-ai">18. Trợ lý AI nhập phòng</a>
+      <a href="#danh-gia">19. Đánh giá & thông tin uy tín</a>
+      <a href="#ban-do">20. Bản đồ & so sánh phòng</a>
+      <a href="#soan-bai-ai">21. AI soạn bài & Tips đăng bài</a>
+      <a href="#phan-cap">22. Phân cấp dự án · Kho phòng sale · Vị trí bản đồ</a>
+      <a href="#nhac-chu-nha">23. Nhắc hỏi chủ nhà</a>
+      <a href="#video">24. Video phòng (TikTok, YouTube…)</a>
+      <a href="#bao-mat">25. Bảo mật & tường lửa</a>
+      <a href="#du-an">26. Thêm dự án / toà nhà & nhập nhanh nhiều phòng</a>
+      <a href="#di-dong">27. Dùng trên điện thoại · tiêu đề phòng · logo</a>
+      <a href="#admin-chung">28. Trang Admin chung · Quản lý dự án · Sale</a>
+      <a href="#tai-khoan">29. Tạo & quản lý tài khoản</a>
+      <a href="#nhan-su">30. Quản lý nhân sự & thời gian làm việc</a>
+      <a href="#khieu-nai">31. Góp ý của khách</a>
+      <a href="#quan-ly-trang">32. Quản lý các trang · bảo trì</a>
+      <a href="#bang-tin">33. Bảng tin ảnh trang chủ · bộ lọc</a>
+    </nav>
+
+    <article class="prose">
+      <h2 id="tong-quan">1. Phần mềm gồm những gì?</h2>
+      <p>DACOPO chạy ngay trên máy tính của bạn và tạo ra một <b>trang web</b> gồm 2 phần:</p>
+      <div class="keyfacts" style="grid-template-columns:1fr 1fr">
+        <div class="keyfact"><span class="ic tone-0"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><div><b>Trang khách hàng</b><small>Khách xem phòng, lọc theo giá, khu vực, lưu phòng yêu thích, đặt lịch xem phòng.</small></div></div>
+        <div class="keyfact"><span class="ic tone-1"><svg class="icon" viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><b>Trang quản trị</b><small>Trang <b>Admin</b> (/admin) quản lý chung: khách liên hệ, góp ý, tài khoản, nhân sự, cài đặt. <b>Quản lý dự án</b> là <b>web riêng</b> (cổng 3001): giỏ hàng phòng, toà nhà, bài đăng, nhập Excel/Zalo. Xem mục 28.</small></div></div>
+      </div>
+      <p>Ngoài ra có <b>trang nhân viên sale</b> (<code>/sale</code>) để sale lấy phòng và đăng tin vào các hội nhóm Facebook – xem mục 10.</p>
+      <p>Toàn bộ dữ liệu được lưu <b>ngay trên máy của bạn</b> (thư mục <code>data</code>), không phụ thuộc dịch vụ bên ngoài, không mất phí duy trì.</p>
+
+      <h2 id="cai-dat">2. Cài đặt lần đầu (chỉ làm 1 lần)</h2>
+      <h3>Bước 1 – Cài Node.js (bộ chạy chương trình)</h3>
+      <ol class="step-list">
+        <li>Mở trình duyệt, vào trang <b>nodejs.org</b>.</li>
+        <li>Bấm nút tải bản có chữ <b>LTS</b> (bản ổn định, phiên bản 22 trở lên).</li>
+        <li>Mở tệp vừa tải, bấm <b>Next → Next → Install</b> cho đến khi xong. Không cần thay đổi tuỳ chọn nào.</li>
+      </ol>
+      <h3>Bước 2 – Đặt thư mục DACOPO</h3>
+      <ol class="step-list">
+        <li>Giải nén tệp <code>dacopo.zip</code> (chuột phải → <b>Extract All / Giải nén</b>).</li>
+        <li>Đặt thư mục <code>dacopo</code> ở nơi dễ nhớ, ví dụ <code>D:\DACOPO</code> hoặc <b>Desktop</b>.</li>
+      </ol>
+      <div class="callout tip"><span>💡</span><p>Không cần chạy lệnh <code>npm install</code> hay cài thêm gì khác – phần mềm được viết để chạy ngay.</p></div>
+
+      <h2 id="khoi-dong">3. Mở & tắt phần mềm hằng ngày</h2>
+      <h3>Trên Windows</h3>
+      <ol class="step-list">
+        <li>Mở thư mục <code>dacopo</code>, <b>nhấp đúp tệp <code>start-windows.bat</code></b>.</li>
+        <li>Một cửa sổ đen hiện ra kèm dòng <b>“DACOPO đã khởi động thành công”</b>, trình duyệt sẽ tự mở trang web.</li>
+        <li><b>Giữ cửa sổ đen đó mở</b> trong suốt thời gian sử dụng (có thể thu nhỏ xuống thanh tác vụ).</li>
+      </ol>
+      <h3>Trên macOS</h3>
+      <ol class="step-list">
+        <li>Nhấp đúp tệp <code>start-mac.command</code>. Lần đầu nếu máy chặn: chuột phải → <b>Open</b> → <b>Open</b>.</li>
+      </ol>
+      <h3>Địa chỉ truy cập</h3>
+      <ul>
+        <li>Trang khách hàng: <code>http://localhost:3000</code></li>
+        <li>Trang Admin: <code>http://localhost:3000/admin</code></li>
+        <li>Web Quản lý dự án (riêng): <code>http://localhost:3001</code></li>
+        <li>Trang sale: <code>http://localhost:3000/sale</code></li>
+      </ul>
+      <p><b>Tắt phần mềm:</b> đóng cửa sổ đen (hoặc bấm <kbd>Ctrl</kbd> + <kbd>C</kbd> trong cửa sổ đó).</p>
+      <div class="callout info"><span>ℹ️</span><p>Khi tắt phần mềm, trang web sẽ không truy cập được nữa nhưng <b>dữ liệu không bị mất</b>. Lần sau mở lại mọi thứ vẫn còn nguyên.</p></div>
+
+      <h2 id="dang-nhap">4. Đăng nhập & đổi mật khẩu</h2>
+      <ol class="step-list">
+        <li>Vào <code>http://localhost:3000/admin</code>.</li>
+        <li>Tên đăng nhập: <code>admin</code> – Mật khẩu mặc định: <code>admin123</code>.</li>
+        <li><b>Quan trọng:</b> vào menu <b>Cài đặt → Đổi mật khẩu</b> và đặt mật khẩu mới ngay lần đầu. Ghi mật khẩu ra giấy cất ở nơi an toàn.</li>
+      </ol>
+      <h3>Thêm người quản trị (nhiều tài khoản admin)</h3>
+      <p>Mỗi người quản lý nên có tài khoản riêng thay vì dùng chung <code>admin</code>: vào <b>Tài khoản & nhóm FB</b> → <b>Thêm tài khoản</b> → chọn quyền <b>Admin</b>, điền họ tên, tên đăng nhập, mật khẩu. Admin mới có <b>toàn quyền</b> như bạn (sửa phòng, khách, cài đặt, tạo/khoá tài khoản khác). Có thể đổi một tài khoản giữa <b>Admin ⇄ Sale</b> bằng nút sửa ✏️.</p>
+      <ul>
+        <li>Không ai tự khoá, tự xoá hoặc tự bỏ quyền admin của chính mình được, và luôn phải còn ít nhất 1 admin đang hoạt động – nên không thể “khoá nhầm” cả công ty.</li>
+        <li>Người nghỉ việc: bấm nút mắt để <b>khoá</b> (bị đăng xuất ngay) hoặc xoá tài khoản. Dữ liệu phòng không bị ảnh hưởng.</li>
+        <li>Quên mật khẩu: một admin khác đặt lại bằng nút ✏️. Nếu không còn ai đăng nhập được, chạy <code>reset-password.bat</code> (mục 17) để đưa tài khoản <code>admin</code> về mật khẩu <code>admin123</code>.</li>
+      </ul>
+      <div class="callout warn"><span>⚠️</span><p>Nếu nhập sai mật khẩu quá 10 lần, hệ thống sẽ tạm khoá đăng nhập 15 phút để chống dò mật khẩu.</p></div>
+
+      <h2 id="cai-dat-web">5. Điền thông tin công ty</h2>
+      <p>Vào <b>Cài đặt & mẫu bài</b>, điền: tên thương hiệu, khẩu hiệu, hotline, số Zalo, email, địa chỉ, giờ làm việc, đoạn giới thiệu. Bấm <b>Lưu cài đặt</b>. Các thông tin này tự động hiện ở đầu trang, chân trang, nút “Gọi ngay”, “Chat Zalo” và trang Liên hệ.</p>
+      <p><b>Khối “Cam kết” ở trang chủ</b> (dải nền xanh đậm giữa trang): cũng sửa trong <b>Cài đặt & mẫu bài</b>. Điền tiêu đề (bọc chữ trong dấu sao như <code>*ưng ý*</code> để tô màu nổi bật), lời mời ngắn, và danh sách cam kết – <b>mỗi dòng một ý</b>, dạng <code>Tiêu đề | Mô tả</code>, tối đa 6 dòng. Có thể chèn <code>{gio_lam_viec}</code>, <code>{hotline}</code> để tự điền theo thông tin liên hệ. Ô xem trước ngay bên dưới cho thấy kết quả. Muốn ẩn hẳn khối này, xoá trống tiêu đề và danh sách.</p>
+      <p>Khi đã quen, bấm <b>Xoá phòng mẫu</b> (cũng ở trang Cài đặt) để xoá 8 phòng minh hoạ có sẵn.</p>
+
+      <h2 id="dang-tin">6. Thêm phòng mới</h2>
+      <div class="callout tip"><span>⚡</span><p><b>Cách nhanh nhất:</b> có sẵn tin Zalo/Facebook của chủ nhà? Dán nguyên văn vào ô <b>“Điền nhanh từ tin Zalo / Facebook”</b> ở đầu trang rồi bấm <b>Tự điền</b>. DACOPO tự nhận giá, diện tích, địa chỉ, phường, quận, tiền điện nước, phí xe, tiện ích, SĐT chủ. Bạn chỉ cần kiểm tra lại và chọn loại phòng.</p></div>
+      <ol class="step-list">
+        <li>Bấm nút <b>“+ Thêm phòng”</b> (góc trên phải) hoặc menu <b>Thêm phòng</b>.</li>
+        <li><b>Tiêu đề:</b> loại phòng + điểm nổi bật + vị trí. VD: <i>“Căn hộ mini 1PN full nội thất, gần chợ Bà Chiểu”</i>.</li>
+        <li><b>Loại phòng</b>, <b>Dự án / Toà nhà</b> (gõ tên toà nhà, VD “DACOPO Văn Lang” – phòng cùng toà gõ giống nhau để gom thành một dự án). <b>Mã phòng</b> để trống thì phần mềm tự tạo theo quận: Bình Thạnh → <code>BT-001</code>, Quận 7 → <code>Q7-001</code>.</li>
+        <li><b>Hình ảnh:</b> bấm khung tải ảnh, chọn nhiều ảnh cùng lúc. Có album đầy đủ trên Google Drive/Zalo thì dán vào ô <b>Link album</b> để gửi khách.</li>
+        <li><b>Giá thuê:</b> nhập số đầy đủ, VD <code>3500000</code> (bên dưới hiện “= 3,5 triệu” để kiểm tra). Điền tiền điện, nước, wifi, dịch vụ; ô <b>Gửi xe</b> có nút chọn nhanh “Miễn phí”, “100.000đ/xe”…</li>
+        <li>Nhập <b>diện tích</b>, <b>địa chỉ</b>, <b>quận</b> (gõ thống nhất, VD luôn ghi “Bình Thạnh”), chọn <b>tiện ích</b>.</li>
+        <li>Cột phải: chọn <b>Tình trạng</b> (Còn trống / Sắp trống + ngày trống / Đã thuê / Đang ẩn). Mục <b>Nội bộ</b> ghi chủ nhà, SĐT chủ, hoa hồng, ghi chú – <b>khách không bao giờ nhìn thấy</b>.</li>
+        <li>Bấm <b>Lưu phòng</b>. Sau khi lưu có thêm nút <b>Tạo bài đăng</b>, <b>Nhân bản</b> (cho phòng giống nhau trong cùng toà, sao chép cả ảnh) và <b>Xem trên trang web</b>.</li>
+      </ol>
+
+      <h2 id="hinh-anh">7. Mẹo chụp & tải hình ảnh</h2>
+      <ul>
+        <li>Chụp <b>ngang</b>, ban ngày, mở hết đèn và rèm cửa; dọn gọn đồ đạc trước khi chụp.</li>
+        <li>Nên có 5–10 ảnh: toàn cảnh phòng, giường, bếp, WC, ban công/cửa sổ, lối vào, khu để xe.</li>
+        <li><b>Ảnh đầu tiên là ảnh bìa</b> – chọn ảnh đẹp nhất. Di chuột lên ảnh khác và bấm ⭐ để đặt làm ảnh bìa, hoặc <b>kéo thả</b> để sắp xếp thứ tự.</li>
+        <li>Bấm ✕ trên ảnh để xoá ảnh. Thay đổi chỉ được lưu khi bấm <b>Lưu thay đổi</b>.</li>
+        <li>Ảnh chụp từ điện thoại (5–10MB) được phần mềm <b>tự động nén</b> còn khoảng 200–400KB, trang web vẫn nét mà tải rất nhanh.</li>
+      </ul>
+
+      <h2 id="quan-ly-tin">8. Giỏ hàng phòng – tìm phòng cho khách trong vài giây</h2>
+      <p><b>Giỏ hàng phòng</b> là trang mở đầu tiên khi đăng nhập. Khi khách hỏi, bạn chỉ cần gõ đúng lời khách vào ô <b>“Khách cần gì?”</b>, ví dụ:</p>
+      <ul>
+        <li><code>phòng trọ bình thạnh dưới 4tr máy lạnh 2 người</code></li>
+        <li><code>q7 3-5tr ban công</code> · <code>studio pn tầm 6tr nuôi mèo</code> · <code>căn hộ dịch vụ trên 8 triệu 30m2</code></li>
+        <li><code>BT-001</code> (tìm theo mã) · <code>free xe</code> · tên dự án như <code>sunrise city</code></li>
+      </ul>
+      <p>Phần mềm hiểu khu vực (q7, quận 7, bình thạnh, BT, PN, GV…), giá (dưới 5tr, 3-5tr, tầm 4tr, 3tr5), số người, m², số phòng ngủ (2pn), loại phòng, tiện ích và dự án. Các điều kiện hiện thành <b>thẻ “Đang lọc”</b> – bấm <b>×</b> trên thẻ để bỏ bớt. Nếu ít phòng khớp, mục <b>Gần khớp</b> gợi ý thêm phòng chỉ lệch 1 tiêu chí (VD giá cao hơn 10%).</p>
+      <p><b>Bộ lọc chi tiết</b>: bấm các nút khu vực / dự án / loại / tiện ích (số nhỏ bên cạnh là số phòng), nhập khoảng giá theo triệu, chọn tình trạng.</p>
+      <p>Trên mỗi thẻ phòng bạn có thể:</p>
+      <ul>
+        <li><b>Đổi tình trạng</b> ngay ở ô chọn: <span class="status-pill status-available">Còn trống</span> <span class="status-pill status-soon">Sắp trống</span> <span class="status-pill status-rented">Đã thuê</span> <span class="status-pill status-hidden">Đang ẩn</span>. Chọn “Sắp trống” sẽ hỏi ngày trống; trang web hiện “Sắp trống từ …” để khách đặt cọc trước.</li>
+        <li>Bấm <b>✓ Vẫn còn</b> sau khi gọi chủ nhà xác nhận phòng còn. Phòng còn/sắp trống mà <b>quá 14 ngày</b> chưa xác nhận sẽ hiện chữ đỏ và được đếm ở ô <b>“cần gọi chủ kiểm tra”</b> – bấm ô đó để ra danh sách cần gọi. Nhờ vậy không bao giờ gửi khách phòng đã hết.</li>
+        <li>⭐ đặt phòng <b>nổi bật</b> ở trang chủ · ✏️ sửa · biểu tượng chia sẻ để tạo bài đăng cho riêng phòng đó.</li>
+        <li>Nút <b>dạng bảng</b> (☰) để xem nhiều phòng cùng lúc, có thêm nút nhân bản và xoá.</li>
+      </ul>
+
+      <h2 id="dang-bai">9. Tạo bài đăng hội nhóm & tin gửi khách</h2>
+      <ol class="step-list">
+        <li>Trong giỏ hàng, tích ô <b>Chọn</b> trên các phòng muốn giới thiệu (hoặc <b>Chọn tất cả</b>). Thanh đen hiện ở cuối màn hình.</li>
+        <li>Bấm <b>Tạo bài đăng nhóm</b> (đăng Facebook/Zalo group) hoặc <b>Tin gửi khách</b> (nhắn riêng cho khách, có link xem ảnh).</li>
+        <li>Bật/tắt: giá, số nhà chi tiết (mặc định ẩn số nhà, chỉ ghi tên đường), điện nước xe, tiện ích, link ảnh, liên hệ, hashtag, biểu tượng cảm xúc.</li>
+        <li>Bấm <b>Đổi cách viết khác</b> để có 3 kiểu viết khác nhau (tránh bài đăng bị trùng lặp). Bấm <b>Sao chép</b> rồi dán vào Zalo/Facebook.</li>
+      </ol>
+      <div class="callout tip"><span>✍️</span><p>Vào <b>Cài đặt & mẫu bài</b> để điền tên người đăng, SĐT, hashtag, chữ ký cuối bài. Muốn bài theo đúng phong cách riêng, viết <b>Mẫu của tôi</b> với các chỗ trống như <code>{ma}</code>, <code>{gia}</code>, <code>{duong}</code>, <code>{quan}</code>, <code>{tien_ich}</code>… (bấm các nút nhỏ để chèn), sau đó tích <b>Dùng “Mẫu của tôi”</b> khi tạo bài.</p></div>
+
+      <h2 id="sale">10. Nhân viên sale & đăng hội nhóm Facebook</h2>
+      <p>Trang <b>/sale</b> dành cho nhân viên sale: lấy phòng trong kho, chọn ảnh, viết lời mở bài và đăng vào các hội nhóm cho thuê. <b>Sale không thể sửa thông số phòng</b> (giá, diện tích, chi phí, tiện ích…) – phần này luôn được lấy từ dữ liệu Admin, nên bài đăng không bao giờ sai giá.</p>
+      <h3>Việc của Admin (làm 1 lần)</h3>
+      <ol class="step-list">
+        <li>Vào menu <b>Tài khoản & nhóm FB</b> → <b>Thêm tài khoản</b> → chọn quyền <b>Sale</b>, điền họ tên, tên đăng nhập (chữ không dấu, VD <code>sale.an</code>), SĐT (hiện ở cuối bài đăng) và mật khẩu. Gửi cho nhân viên địa chỉ <code>http://…/sale</code> (nút <b>Sao chép link</b>).</li>
+        <li><b>Thêm hội nhóm</b>: mở nhóm trên Facebook, sao chép đường link trên thanh địa chỉ (dạng <code>https://www.facebook.com/groups/…</code>) và dán vào. Có thể ghi <b>lưu ý</b> của nhóm (VD “chỉ 1 bài/ngày”) – sale sẽ thấy khi đăng.</li>
+        <li>Theo dõi bảng <b>Nhật ký đăng bài</b>: ai đăng phòng nào, vào nhóm nào, lúc nào, kèm link bài. Nhân viên nghỉ việc → bấm <b>Khoá</b> (bị đăng xuất ngay) hoặc xoá.</li>
+      </ol>
+      <h3>Việc của nhân viên sale</h3>
+      <ol class="step-list">
+        <li><b>Kho phòng</b>: tìm theo mã, tên đường, khu vực, giá. Chỉ thấy phòng <b>còn trống / sắp trống</b>; thấy cả <b>hoa hồng (HH)</b>. Bấm <b>Xem ảnh</b> để xem, tải hoặc sao chép từng ảnh; bấm <b>Thêm vào bài</b> trên các phòng muốn đăng.</li>
+        <li><b>Soạn bài</b> gồm 3 phần: ① <b>Mở bài</b> (sale tự viết, có sẵn câu gợi ý) – ② <b>Thông số phòng</b> (ô gạch chéo, <b>khoá</b>, máy tự tạo) – ③ <b>Kết bài</b> (tên & SĐT của sale, hashtag; sửa được).</li>
+        <li>Chọn <b>ảnh đăng kèm</b> bằng cách bấm vào ảnh – số trên ảnh là thứ tự. Chỉ được dùng ảnh công ty đã tải lên.</li>
+        <li>Ở cột phải bấm <b>Đăng</b> cạnh tên nhóm → bấm <b>Tải ảnh</b> → bấm <b>Sao chép & mở nhóm Facebook</b> → trong nhóm, dán nội dung, thêm ảnh vừa tải, bấm Đăng → quay lại bấm <b>Tôi đã đăng xong</b> (nên dán link bài để quản lý kiểm tra).</li>
+        <li><b>Bài của tôi</b>: các bài đã lưu và các nhóm đã đăng. Bấm <b>Mở & đăng</b> để đăng lại bài cũ vào nhóm khác. Nếu phòng đã cho thuê, phòng đó tự biến mất khỏi bài.</li>
+      </ol>
+      <div class="callout warn"><span>🔒</span><p>Nếu mở bài / kết bài có ghi giá (“3tr5”, “3.500.000đ”), diện tích (“25m2”), số người, số phòng ngủ… phần mềm sẽ <b>báo đỏ và không cho lưu</b>. Thông số đã có sẵn trong khung khoá. Thấy thông số sai → báo Admin sửa, mọi bài của sale tự cập nhật theo.</p></div>
+      <div class="callout tip"><span>💡</span><p>Facebook không còn cho phần mềm bên ngoài tự đăng bài vào hội nhóm, nên DACOPO làm sẵn mọi thứ (nội dung, ảnh, mở đúng nhóm) – sale chỉ cần <b>dán và bấm Đăng</b>. Sale cần <b>tham gia nhóm</b> bằng Facebook cá nhân trước, và không nên đăng cùng một bài vào quá nhiều nhóm trong thời gian ngắn để tránh bị Facebook hạn chế.</p></div>
+
+      <h2 id="du-an">11. Quản lý theo dự án / toà nhà</h2>
+      <p>Menu <b>Dự án</b> gom phòng theo ô “Dự án / Toà nhà”. Mỗi dự án có thanh <b>tỉ lệ lấp đầy</b> (xanh dương = đã thuê, vàng = sắp trống, xanh lá = còn trống), số phòng theo tình trạng, khoảng giá, <b>doanh thu/tháng</b> và số phòng cần gọi kiểm tra. Phía trên là tổng lấp đầy, doanh thu và số tiền đang bỏ trống mỗi tháng.</p>
+      <ul>
+        <li><b>Xem phòng</b>: mở giỏ hàng chỉ với phòng của dự án đó.</li>
+        <li><b>Đăng … phòng</b>: tạo ngay bài đăng cho tất cả phòng còn/sắp trống của dự án.</li>
+        <li><b>+</b>: thêm phòng mới vào dự án – địa chỉ, quận, giá điện nước, chủ nhà… được điền sẵn theo phòng cũ.</li>
+        <li>✏️ <b>Đổi tên</b>: sửa tên dự án cho mọi phòng; gõ trùng tên dự án khác để <b>gộp</b> hai dự án.</li>
+      </ul>
+
+      <h2 id="nhap-excel">12. Nhập phòng hàng loạt từ Excel / tin Zalo & xuất Excel</h2>
+      <p>Bấm <b>Nhập Excel / Zalo</b> ở góc trên. Có 3 cách:</p>
+      <ul>
+        <li><b>Dán bảng Excel:</b> trong Excel/Google Sheets bôi đen cả bảng (gồm dòng tiêu đề) → Ctrl+C → dán. Tên cột được nhận tự động: Mã phòng, Tiêu đề, Loại, Dự án, Giá, Diện tích, Địa chỉ, Phường, Quận, Điện, Nước, Gửi xe, Tiện ích, Chủ nhà, SĐT chủ, Hoa hồng, Trạng thái, Trống từ… Cột nào được nhận sẽ hiện bình thường, cột bị bỏ qua bị gạch ngang.</li>
+        <li><b>Chọn tệp</b> .xlsx hoặc .csv (đọc tệp .xlsx cần có Internet lần đầu; không có mạng thì lưu Excel dưới dạng CSV).</li>
+        <li><b>Dán tin Zalo:</b> dán nhiều tin, mỗi phòng cách nhau một dòng trống.</li>
+      </ul>
+      <p>Xem trước bảng kết quả rồi bấm <b>Nhập</b>. Phòng có <b>mã trùng</b> với phòng đã có sẽ được <b>cập nhật</b> (giữ nguyên ảnh), phòng mới được thêm vào giỏ hàng. Ngược lại, nút <b>Xuất</b> trong giỏ hàng tải tệp Excel (CSV) hoặc sao chép bảng các phòng đang hiển thị – sửa giá hàng loạt trong Excel rồi nhập lại là xong.</p>
+      <div class="callout"><span>🌙</span><p>Làm việc buổi tối? Bấm biểu tượng mặt trăng ở góc trên phải để bật <b>chế độ tối</b>.</p></div>
+
+      <h2 id="khach-hang">13. Xử lý khách liên hệ</h2>
+      <p>Khi khách điền form <b>“Đặt lịch xem phòng”</b> hoặc trang <b>Liên hệ</b>, thông tin hiện trong menu <b>Khách liên hệ</b> (có số đỏ báo khách mới).</p>
+      <ol class="step-list">
+        <li>Bấm vào số điện thoại để gọi (trên điện thoại) hoặc bấm <b>Zalo</b> để nhắn tin.</li>
+        <li>Đổi trạng thái: <b>Mới → Đã liên hệ → Hoàn tất</b> để không bỏ sót khách.</li>
+        <li>Ghi chú chăm sóc vào ô bên dưới (VD: “Hẹn 17h thứ 7, thích phòng tầng cao”) – tự lưu khi bấm ra ngoài.</li>
+        <li>Bấm <b>Xuất Excel (CSV)</b> để tải danh sách khách, mở bằng Excel hoặc Google Sheets.</li>
+      </ol>
+
+      <h2 id="danh-muc">14. Danh mục & tiện ích</h2>
+      <p>Phần mềm có sẵn 7 danh mục phổ biến (tham khảo các trang lớn như Phongtro123, Batdongsan, Chợ Tốt): Phòng trọ, Căn hộ mini, Căn hộ dịch vụ, Căn hộ chung cư, Nhà nguyên căn, Ở ghép/Sleepbox, Mặt bằng/Văn phòng – và 16 tiện ích.</p>
+      <ul>
+        <li>Thêm/sửa trong menu <b>Danh mục</b> hoặc <b>Tiện ích</b>: nhập tên, chọn biểu tượng, số thứ tự (số nhỏ hiện trước).</li>
+        <li>Chỉ xoá được danh mục <b>chưa có tin</b>. Muốn xoá, hãy chuyển các tin sang danh mục khác trước.</li>
+      </ul>
+
+      <h2 id="dien-thoai">15. Dùng trên điện thoại / máy khác trong cùng mạng</h2>
+      <p>Khi khởi động, cửa sổ đen hiển thị dòng <b>“Trong mạng nội bộ: http://192.168.x.x:3000 · Quản lý dự án: http://192.168.x.x:3001”</b>. Điện thoại hoặc máy tính khác <b>kết nối cùng Wi-Fi</b> có thể mở địa chỉ đó để xem web và quản trị.</p>
+      <div class="callout warn"><span>⚠️</span><p>Lần đầu Windows có thể hỏi “Cho phép truy cập mạng” – hãy chọn <b>Allow / Cho phép</b> (mạng riêng tư). Để đưa trang web lên Internet cho khách bên ngoài truy cập, cần thuê máy chủ/hosting hoặc dùng dịch vụ như Cloudflare Tunnel – nên nhờ người có chuyên môn hỗ trợ.</p></div>
+
+      <h2 id="sao-luu">16. Sao lưu & chuyển sang máy khác</h2>
+      <ol class="step-list">
+        <li><b>Sao lưu:</b> tắt phần mềm, copy <b>toàn bộ thư mục <code>data</code></b> (chứa cơ sở dữ liệu + hình ảnh) sang USB hoặc Google Drive. Nên làm mỗi tuần.</li>
+        <li><b>Khôi phục / chuyển máy:</b> cài Node.js ở máy mới, chép thư mục <code>dacopo</code> sang, rồi dán đè thư mục <code>data</code> đã sao lưu vào.</li>
+        <li>Ngoài ra trong <b>Cài đặt</b> có nút <b>Tải bản sao lưu (.json)</b> để lưu nhanh dữ liệu chữ (không gồm ảnh).</li>
+      </ol>
+      <div class="callout warn"><span>⚠️</span><p><b>Đừng xoá thư mục <code>data</code></b> – đó là toàn bộ dữ liệu của bạn. Khi cập nhật phiên bản phần mềm mới, chỉ thay các tệp khác, giữ nguyên <code>data</code>.</p></div>
+
+      <h2 id="su-co">17. Xử lý sự cố thường gặp</h2>
+      <div class="faq">
+        <details><summary>Nhấp đúp start-windows.bat nhưng cửa sổ báo “chưa cài Node.js”</summary><p>Cài Node.js theo mục 2, sau đó <b>khởi động lại máy tính</b> rồi thử lại.</p></details>
+        <details><summary>Báo “Cổng 3000 (hoặc 3001) đang được dùng”</summary><p>Phần mềm đã đang chạy ở một cửa sổ khác – chỉ cần mở trình duyệt vào <code>http://localhost:3000</code> (web Quản lý dự án: <code>http://localhost:3001</code>). Nếu vẫn lỗi, khởi động lại máy tính.</p></details>
+        <details><summary>Trang web báo “Không kết nối được tới máy chủ”</summary><p>Cửa sổ đen đã bị đóng. Mở lại <code>start-windows.bat</code>.</p></details>
+        <details><summary>Quên mật khẩu quản trị</summary><p>Nếu còn admin khác đăng nhập được, nhờ họ đặt lại mật khẩu trong <b>Tài khoản & nhóm FB</b>. Nếu không: tắt phần mềm. Trong thư mục <code>dacopo</code>, nhấp đúp <code>reset-password.bat</code> (Windows) – mật khẩu trở về <code>admin123</code>. Dữ liệu không bị ảnh hưởng.</p></details>
+        <details><summary>Tải ảnh lên bị lỗi</summary><p>Chỉ hỗ trợ ảnh JPG, PNG, WEBP. Ảnh iPhone dạng HEIC: vào Cài đặt iPhone → Camera → Định dạng → chọn “Tương thích nhất”, hoặc gửi ảnh qua Zalo rồi tải lại về máy.</p></details>
+        <details><summary>Bản đồ không hiện</summary><p>Bản đồ dùng Google Maps nên cần có Internet. Hãy ghi địa chỉ đầy đủ (số nhà, đường, phường, quận) để bản đồ chính xác.</p></details>
+        <details><summary>Sale báo “Tài khoản đã bị khoá” / quên mật khẩu</summary><p>Admin vào <b>Tài khoản & nhóm FB</b>, bấm nút sửa (✏️) cạnh tên nhân viên để đặt mật khẩu mới, hoặc bấm nút mắt để mở khoá.</p></details>
+        <details><summary>Bấm “Sao chép & mở nhóm” nhưng nhóm không mở</summary><p>Trình duyệt đang chặn cửa sổ bật lên: bấm biểu tượng chặn trên thanh địa chỉ → chọn <b>Luôn cho phép</b>. Trên điện thoại, nên cài sẵn ứng dụng Facebook.</p></details>
+        <details><summary>Muốn đổi cổng 3000 sang số khác</summary><p>Mở <code>start-windows.bat</code> bằng Notepad, sửa dòng <code>set PORT=3000</code> thành số khác (VD 8080), lưu lại. Web Quản lý dự án tự dùng cổng kế tiếp (VD 8081); muốn chọn số khác thì thêm dòng <code>set PM_PORT=...</code>.</p></details>
+      </div>
+      <h2 id="tro-ly-ai">18. Trợ lý AI nhập phòng từ thư mục trên máy tính</h2>
+      <p>Khi chủ nhà / đối tác gửi cả một thư mục (bảng giá Excel, tờ giới thiệu Word/PDF, ảnh từng phòng), bạn không cần gõ lại từng phòng. Vào menu <b>Trợ lý AI nhập phòng</b>:</p>
+      <ol class="step-list">
+        <li>Bấm <b>Chọn thư mục</b> (hoặc kéo thả cả thư mục vào khung trò chuyện). Trợ lý tự đọc tệp Excel (.xlsx), Word (.docx), CSV, TXT, PDF và liệt kê ảnh.</li>
+        <li>Bấm <b>Đọc bằng AI</b> (hoặc <b>Đọc nhanh</b> nếu chưa có khoá AI). Trợ lý lập danh sách phòng: mã, loại, giá, diện tích, địa chỉ, chi phí, tiện ích… và <b>tự ghép ảnh</b> theo mã phòng / thư mục con.</li>
+        <li>Kiểm tra bảng. Cột <b>Kiểm tra</b> báo phòng nào thiếu giá, quận, ảnh. Bấm biểu tượng ✎ để mở chi tiết, sửa thông tin và bấm vào ảnh để chọn / bỏ (ảnh số 1 là ảnh bìa).</li>
+        <li>Ở chế độ AI, bạn có thể <b>nhắn yêu cầu</b> như nói chuyện: <i>“giá phòng P302 là 4tr2”</i>, <i>“tất cả là căn hộ mini, dự án DACOPO Văn Lang”</i>, <i>“bỏ phòng P101 vì đã cho thuê”</i>.</li>
+        <li>Chọn trạng thái khi lưu (nên chọn <b>Đang ẩn</b> để kiểm tra lại trước khi hiện lên web) và cách xử lý phòng <b>trùng mã</b> (bỏ qua hoặc cập nhật + thêm ảnh), rồi bấm <b>Lưu vào kho</b>. Ảnh được nén tự động trước khi tải lên.</li>
+      </ol>
+      <p><b>Cách sắp thư mục để trợ lý đọc chính xác nhất:</b> mỗi phòng một thư mục con đặt tên theo mã phòng (VD: <code>P201</code>), chứa ảnh của phòng đó; bảng giá chung để ở thư mục ngoài cùng, có cột <i>Mã phòng</i>. Ảnh dùng chung (mặt tiền, sảnh) để ở ngoài, bạn chọn thêm cho phòng nếu muốn. Tệp giới thiệu chung (điện, nước, tiện ích toà nhà) sẽ được bổ sung cho mọi phòng cùng thư mục.</p>
+      <p><b>Bật AI (khuyên dùng):</b> trợ lý dùng mô hình Claude của Anthropic để hiểu tài liệu viết tự do. Tạo tài khoản tại <b>console.anthropic.com</b> → nạp tiền (trả theo lượng dùng – xem bảng giá trên trang Anthropic; thư mục càng nhiều tệp, chi phí mỗi lần đọc càng cao) → <b>API Keys</b> → <b>Create Key</b> → sao chép khoá bắt đầu bằng <code>sk-ant-</code> → dán vào <b>Cài đặt → Trợ lý AI nhập phòng</b>. Khoá chỉ lưu trên máy chạy DACOPO, không hiện ra trang web và không ai khác xem được (ô khoá luôn hiện dạng che ••••).</p>
+      <div class="callout"><span>🔒</span><p>Ở chế độ AI, <b>chữ</b> trong các tệp thông tin (và tệp PDF) được gửi tới Claude để đọc; <b>ảnh không được gửi đi</b>. Nếu thư mục có thông tin nhạy cảm (CMND, hợp đồng…), hãy bỏ các tệp đó ra trước khi chọn thư mục. Chế độ <b>Đọc nhanh</b> xử lý hoàn toàn trên máy, không cần Internet. Máy chạy DACOPO cần có Internet để dùng chế độ AI.</p></div>
+
+      <h2 id="danh-gia">19. Đánh giá khách thuê & thông tin uy tín</h2>
+      <ul>
+        <li><b>Đánh giá thật:</b> khách viết đánh giá ở cuối trang chi tiết phòng (chấm sao, cảm nhận, kèm số điện thoại – <b>không hiển thị công khai</b>). Đánh giá chỉ hiện sau khi bạn duyệt ở menu <b>Đánh giá</b> (có số đếm chờ duyệt). Nếu số điện thoại trùng với khách từng liên hệ / hẹn xem phòng, đánh giá được tự gắn nhãn <b>Đã xác minh</b>. Bạn có thể viết phản hồi hiện ngay dưới đánh giá. Không có chức năng sửa nội dung đánh giá của khách – để đánh giá luôn là thật.</li>
+        <li>Khi đã có đánh giá được duyệt, trang chủ hiện điểm trung bình và mục <b>“Khách thuê nói gì”</b>; chưa có đánh giá thì mục này tự ẩn.</li>
+        <li><b>Số phòng đã cho thuê:</b> mỗi lần bạn chuyển một phòng sang <b>Đã thuê</b>, DACOPO tự đếm. Vào <b>Cài đặt → Uy tín & thông tin pháp lý</b> để nhập thêm số phòng đã cho thuê <i>trước khi</i> dùng phần mềm (chỉ nhập số thật). Trang chủ hiện “1.240+ phòng đã cho thuê”.</li>
+        <li><b>Thông tin pháp lý:</b> tên công ty, mã số thuế, giấy phép kinh doanh, người đại diện – hiện ở chân trang và trang Liên hệ. Ô nào để trống thì không hiện.</li>
+        <li>Mẹo: sau khi khách dọn vào 1–2 tuần, gửi link phòng qua Zalo và nhờ khách đánh giá.</li>
+      </ul>
+
+      <h2 id="ban-do">20. Tìm phòng trên bản đồ & so sánh phòng</h2>
+      <ul>
+        <li><b>Bản đồ</b> (menu trên trang web, địa chỉ <code>/ban-do</code>): khách thấy giá từng phòng trên bản đồ, lọc theo loại và mức giá; danh sách bên cạnh tự cập nhật theo vùng đang xem. Trên điện thoại có nút chuyển Bản đồ ⇄ Danh sách.</li>
+        <li><b>Đặt vị trí cho phòng:</b> trong form sửa phòng, mục <b>Vị trí trên bản đồ</b> – dán link Google Maps (hoặc toạ độ), bấm <b>Tìm theo địa chỉ</b>, hoặc <b>Chọn trên bản đồ</b> rồi bấm/kéo ghim. Phòng chưa có toạ độ vẫn hiện trên bản đồ ở vị trí <b>gần đúng theo quận</b> (giá có viền nét đứt) để không lộ địa chỉ chính xác.</li>
+        <li><b>So sánh phòng:</b> khách bấm nút <b>⇅ So sánh</b> trên tối đa 3 phòng → thanh so sánh hiện ở cuối màn hình → trang <code>/so-sanh</code> đặt các phòng cạnh nhau: giá, diện tích, giá/m², tiền cọc, điện nước, phí dịch vụ, gửi xe và từng tiện ích; ô tốt nhất được tô xanh.</li>
+        <li>Bản đồ dùng dữ liệu OpenStreetMap miễn phí nên máy của khách cần có Internet để tải nền bản đồ.</li>
+      </ul>
+
+      <h2 id="soan-bai-ai">21. AI soạn bài (mở bài · thân bài · kết bài) & Tips đăng bài</h2>
+      <p><b>Bài đăng của sale gồm:</b></p>
+      <ul>
+        <li><b>① Mở bài:</b> câu gây chú ý, sale được sửa.</li>
+        <li><b>② Thân bài:</b> gồm hai phần.
+          <ul>
+            <li>Đoạn <b>mô tả</b>: cảm nhận, vị trí, tiện ích, hợp với ai. Sale được sửa.</li>
+            <li><b>Khung thông số</b>: giá, diện tích, chi phí. Phần này bị khoá và luôn lấy đúng từ dữ liệu Admin.</li>
+          </ul></li>
+        <li><b>③ Kết bài:</b> lời mời xem phòng, kèm liên hệ của sale.</li>
+      </ul>
+      <p>Phần sale được sửa không được ghi giá, diện tích hay số người. Hệ thống tự chặn để bài không bao giờ sai thông số.</p>
+      <ul>
+        <li><b>Trợ lý soạn bài</b> nằm ở trang sale → <b>Soạn bài</b>.
+          <ol>
+            <li>Chọn nơi đăng: hội nhóm Facebook, Zalo, TikTok hoặc Chợ Tốt.</li>
+            <li>Chọn giọng văn: thân thiện, chuyên nghiệp, ngắn gọn, thu hút, hợp sinh viên hoặc gia đình.</li>
+            <li>Nếu muốn, gõ thêm yêu cầu, ví dụ “nhấn mạnh gần trường”.</li>
+            <li>Bấm một trong hai nút:
+              <ul>
+                <li><b>Viết bằng AI:</b> Claude viết cả ba phần. Cần admin dán khoá AI ở <b>Cài đặt → Trợ lý AI</b>.</li>
+                <li><b>Soạn nhanh theo mẫu:</b> không cần AI, ghép từ kho câu có sẵn.</li>
+              </ul></li>
+          </ol>
+          <p>Mỗi lần bấm sẽ ra một phiên bản khác. Bấm <b>↶ Hoàn tác</b> để lấy lại nội dung cũ. Nếu AI lỡ viết câu có con số, câu đó sẽ tự bị bỏ.</p></li>
+        <li><b>Dạy AI giọng văn hội nhóm:</b> vào <b>Admin → Tips & bài mẫu cho sale → Bài mẫu cho AI</b>.
+          <ul>
+            <li>Dán các bài cho thuê nhiều tương tác copy từ hội nhóm. Nhiều bài thì ngăn cách bằng một dòng <code>---</code>.</li>
+            <li>AI học giọng văn, cách mở bài và nhịp câu. Nó không chép nguyên câu và không lấy thông tin phòng của bài mẫu.</li>
+            <li>Nên có 5–20 bài đa dạng. Xoá các bài mẫu ví dụ có sẵn khi đã có bài thật.</li>
+            <li>Phần mềm không tự vào Facebook để lấy bài (Facebook không cho phép). Người trong công ty chọn bài hay rồi dán vào.</li>
+          </ul></li>
+        <li><b>Tips đăng bài cho sale:</b> vào <b>Admin → Tips & bài mẫu cho sale → Tips đăng bài</b>.
+          <ul>
+            <li>Viết mẹo theo từng nền tảng (Facebook, Zalo, TikTok, Chợ Tốt…).</li>
+            <li>Thêm tối đa 12 <b>ảnh thực hiện mẫu</b> có chú thích, ví dụ ảnh chụp màn hình từng bước.</li>
+            <li>Đánh dấu <b>📌 Quan trọng</b> để tip hiện ngay cạnh khung soạn bài.</li>
+            <li>Bỏ chọn “Chia sẻ cho sale” để lưu tip làm bản nháp.</li>
+          </ul>
+          Sale đọc tips ở mục <b>Tips đăng bài</b>; khi có tip mới, menu hiện nhãn <b>Mới</b>. DACOPO có sẵn 7 tips về né spam Facebook, nội quy nhóm, Zalo và TikTok để bạn sửa theo kinh nghiệm của công ty.</li>
+        <li><b>Né spam Facebook:</b>
+          <ul>
+            <li>Mỗi nhóm đăng một phiên bản khác: bấm soạn lại và đổi ảnh bìa.</li>
+            <li>Giãn cách 15–30 phút giữa các lần đăng.</li>
+            <li>Không chèn link vào bài và không dùng phần mềm đăng tự động.</li>
+          </ul></li>
+      </ul>
+
+      <h2 id="phan-cap">22. Phân cấp dự án · Kho phòng của sale · Vị trí trên bản đồ</h2>
+      <p><b>Phân cấp dự án</b> giúp sale biết dự án nào cần ưu tiên tư vấn và đăng bài trước. Có 4 cấp, xếp từ ưu tiên cao xuống thấp:</p>
+      <ol>
+        <li><b>👑 Độc quyền:</b> nổi bật mạnh nhất (viền vàng, lên đầu danh sách). Có đếm ngược số ngày độc quyền còn lại và số phòng trống / sắp trống.</li>
+        <li><b>Hoa hồng cao:</b> nổi bật mức 2 (viền cam).</li>
+        <li><b>Nổi bật:</b> nổi bật mức 3 (viền xanh).</li>
+        <li><b>Duy trì:</b> hiển thị bình thường. Đây là cấp mặc định của mọi dự án.</li>
+      </ol>
+      <ul>
+        <li><b>Cách xếp cấp:</b>
+          <ol>
+            <li>Vào menu <b>Dự án</b> và bấm nút 👑 trên thẻ dự án.</li>
+            <li>Chọn cấp cho dự án.</li>
+            <li>Với cấp độc quyền, nhập ngày hết hạn. Có thể bấm nhanh +30 / +60 / +90 ngày.</li>
+            <li>Nếu cần, ghi chú cho sale, ví dụ “hoa hồng 60%, dẫn khách báo trước 30 phút”.</li>
+          </ol>
+          Bạn đổi cấp được bất cứ lúc nào. Thanh lọc ở đầu trang giúp xem riêng từng cấp.</li>
+        <li><b>Hết hạn độc quyền:</b> khi còn 7 ngày, trang <b>Tổng quan</b> và trang <b>Dự án</b> hiện nhắc nhở. Quá hạn, dự án tự về cấp “Duy trì” trên trang sale cho đến khi bạn gia hạn hoặc đổi cấp.</li>
+        <li><b>Đổi tên dự án</b> vẫn giữ nguyên cấp. Nếu gộp vào một dự án đã có, dự án sau khi gộp giữ cấp của dự án đã có đó.</li>
+      </ul>
+      <p><b>Kho phòng của sale</b> (sale chỉ xem, không sửa được phòng):</p>
+      <ul>
+        <li><b>Dự án ưu tiên:</b> dải thẻ ở đầu trang hiện các dự án độc quyền, hoa hồng cao và nổi bật, kèm số ngày độc quyền còn lại và số phòng. Bấm vào thẻ để lọc phòng của dự án đó.</li>
+        <li><b>Khách cần gì? & Bộ lọc chi tiết:</b> giống hệt giỏ hàng của admin. Sale gõ nhu cầu của khách, ví dụ “bình thạnh dưới 5tr máy lạnh 2 người”. Bộ lọc chi tiết có thêm lọc theo cấp dự án. Phòng mặc định xếp theo cấp dự án.</li>
+        <li><b>Chi tiết phòng:</b> bấm <b>Chi tiết</b> để xem:
+          <ul>
+            <li>đủ ảnh, giá, cọc, chi phí, tiện ích và mô tả;</li>
+            <li><b>tên và số chủ nhà</b>, với nút Gọi / Zalo / Chép số;</li>
+            <li>hoa hồng và ghi chú nội bộ;</li>
+            <li><b>bản đồ vị trí chính xác</b>, với nút Chỉ đường Google Maps.</li>
+          </ul>
+          Nút “Chép thông số gửi khách” chép phần thông số chuẩn để dán vào Zalo cho khách.</li>
+        <li><b>Bản đồ:</b> bấm biểu tượng bản đồ cạnh “Sắp xếp” để xem các phòng đang lọc trên bản đồ theo vị trí chính xác. Phòng độc quyền có ghim màu vàng.</li>
+      </ul>
+      <p><b>Vị trí trên bản đồ – khách và sale khác nhau:</b></p>
+      <ul>
+        <li>Ở form phòng, admin nhập <b>vị trí chính xác</b>. Chỉ admin và sale thấy vị trí này.</li>
+        <li>Trang khách chỉ hiện <b>vị trí tương đối</b>, cách vị trí thật khoảng 50–100m và nằm trên đường đi được. Hệ thống tự tra đường qua dịch vụ OSRM của OpenStreetMap.
+          <ul>
+            <li>Khi không tra được đường, hệ thống tạm dùng điểm lệch ngẫu nhiên 60–95m và tự thử lại sau.</li>
+            <li>Điểm này cố định, không đổi mỗi lần khách xem, nên không thể đoán ra vị trí thật. Hệ thống chỉ tạo lại điểm khi admin đổi vị trí.</li>
+          </ul></li>
+        <li>Form phòng cho biết khách đang thấy lệch bao nhiêu mét, và có link để xem điểm đó.</li>
+        <li>Trang khách cũng <b>ẩn số nhà</b> trong địa chỉ, ví dụ “45 Nguyễn Gia Trí” chỉ hiện “Nguyễn Gia Trí”.</li>
+        <li>Muốn dùng máy chủ OSRM riêng, đặt biến môi trường <code>OSRM_URL</code>. Đặt <code>OSRM_URL=off</code> để chỉ dùng điểm lệch ngẫu nhiên.</li>
+      </ul>
+
+      <h2 id="nhac-chu-nha">23. Nhắc hỏi chủ nhà phòng còn hay không</h2>
+      <p>Mỗi giờ, hệ thống tự kiểm tra các phòng <b>Còn trống</b> và <b>Sắp trống</b>. Phòng được gom theo <b>dự án</b>; phòng lẻ không thuộc dự án được gom theo <b>số điện thoại chủ nhà</b>.</p>
+      <ul>
+        <li><b>Khi nào nhắc:</b> nhóm nào quá <b>7 ngày</b> không có lần cập nhật hay xác nhận nào thì được nhắc <b>1 lần</b>. Đổi số ngày ở cuối trang <b>Nhắc hỏi chủ nhà</b>.</li>
+        <li><b>Thấy nhắc ở đâu:</b> số đỏ trên menu <b>Nhắc hỏi chủ nhà</b>, và dải nhắc ở đầu <b>Giỏ hàng phòng</b> và <b>Tổng quan</b>.</li>
+        <li><b>Mỗi thẻ nhắc có:</b>
+          <ul>
+            <li>tên và số chủ nhà, với nút <b>Gọi</b> / <b>Zalo</b>;</li>
+            <li>danh sách phòng cần hỏi;</li>
+            <li><b>tin nhắn mẫu</b> đã điền sẵn tên chủ nhà và mã phòng – bấm “Chép tin nhắn” rồi dán vào Zalo.</li>
+          </ul></li>
+        <li><b>Sau khi hỏi xong:</b>
+          <ul>
+            <li>Từng phòng: bấm <b>Vẫn còn</b>, <b>Đã cho thuê</b> hoặc <b>Ẩn</b>. Nếu giá đổi, bấm ✏️ để sửa.</li>
+            <li>Cả nhóm: bấm <b>Chủ nhà xác nhận còn tất cả</b> để ghi nhận một lần.</li>
+            <li>Chưa gọi được: bấm <b>Nhắc lại ngày mai</b>.</li>
+          </ul></li>
+        <li><b>Khi nào thẻ đóng:</b> thẻ tự đóng khi mọi phòng trong đó đã được xác nhận. Hệ thống chỉ nhắc lại khi dự án lại im lặng thêm 7 ngày.</li>
+        <li>Phòng mẫu (MẪU) không được nhắc.</li>
+      </ul>
+
+      <h2 id="video">24. Video phòng (TikTok, YouTube, Facebook, Google Drive)</h2>
+      <ul>
+        <li><b>Thêm video:</b> trong form phòng, mục <b>Hình ảnh</b>, ô <b>Video phòng</b>, dán link video. Mỗi dòng 1 link, tối đa 5 link. Dưới ô hiện nhãn đã nhận ra (TikTok, YouTube…) để bạn kiểm tra.</li>
+        <li><b>Loại link được nhận:</b>
+          <ul>
+            <li>TikTok (<code>tiktok.com/@ten/video/…</code>);</li>
+            <li>YouTube và YouTube Shorts;</li>
+            <li>Facebook video / Reels;</li>
+            <li>Google Drive (nhớ chia sẻ “Bất kỳ ai có đường liên kết”);</li>
+            <li>link .mp4.</li>
+          </ul>
+          Link rút gọn như <code>vt.tiktok.com/…</code> vẫn lưu được, nhưng chỉ hiện nút mở sang ứng dụng chứ không phát ngay trên trang. Muốn phát ngay trên trang, hãy mở link rồi chép lại link đầy đủ.</li>
+        <li><b>Trang khách:</b> có mục <b>Video phòng</b>. Trình phát chỉ tải khi khách bấm ▶, nên trang vẫn nhẹ. Thẻ phòng có nhãn <b>▶ Video</b>.</li>
+        <li><b>Trang sale:</b> chi tiết phòng có nút mở và <b>chép link video</b> để gửi khách. Thông số gửi khách và bài đăng tự kèm dòng “🎬 Video: …”.</li>
+      </ul>
+
+      <h2 id="bao-mat">25. Bảo mật & tường lửa trang quản trị</h2>
+      <p>Mở menu <b>Bảo mật & tường lửa</b>. Các lớp bảo vệ:</p>
+      <ul>
+        <li><b>Tường lửa tự động (luôn bật):</b>
+          <ul>
+            <li>Chặn các yêu cầu dò quét và tấn công: tìm tệp <code>.env</code>, <code>.git</code>, <code>wp-login</code>…, chèn mã SQL/XSS, công cụ tấn công như sqlmap/nikto.</li>
+            <li>IP vi phạm nhiều lần bị <b>chặn 1 giờ</b>, tái phạm bị <b>chặn 24 giờ</b>.</li>
+          </ul></li>
+        <li><b>Chống dò mật khẩu:</b>
+          <ul>
+            <li>Sai mật khẩu 5 lần thì tạm khoá 15 phút.</li>
+            <li>Máy cố đăng nhập dồn dập trong lúc đang khoá thì bị chặn IP.</li>
+            <li>Người gõ sai vài lần không làm cả văn phòng bị chặn.</li>
+          </ul></li>
+        <li><b>Xác thực 2 lớp (rất nên bật):</b>
+          <ol>
+            <li>Cài Google Authenticator hoặc Microsoft Authenticator trên điện thoại.</li>
+            <li>Bấm <b>Bắt đầu cài đặt</b> và quét mã QR.</li>
+            <li>Nhập mã 6 số.</li>
+            <li><b>Lưu lại 8 mã dự phòng</b>, mỗi mã dùng 1 lần khi mất điện thoại.</li>
+          </ol>
+          Từ đó, đăng nhập cần cả mật khẩu và mã trên điện thoại.
+          <ul>
+            <li>Admin có thể <b>bắt buộc</b> mọi tài khoản quản trị dùng 2 lớp.</li>
+            <li>Ở <b>Tài khoản & nhóm FB</b>, admin tắt 2 lớp giúp người mất điện thoại bằng nút 🛡.</li>
+          </ul></li>
+        <li><b>Chỉ cho vào trang quản trị từ IP văn phòng:</b>
+          <ul>
+            <li>Dùng khi văn phòng có IP tĩnh. Điền IP hoặc dải mạng, ví dụ <code>113.161.20.15</code> hoặc <code>14.232.0.0/16</code>.</li>
+            <li>Người ngoài có mật khẩu cũng không mở được <code>/admin</code>. <b>Sale không bị ảnh hưởng.</b></li>
+            <li>Danh sách bắt buộc phải có IP bạn đang dùng, để bạn không tự khoá mình.</li>
+          </ul></li>
+        <li><b>Phiên đăng nhập:</b>
+          <ul>
+            <li>Xem ai đang đăng nhập, trên thiết bị nào, IP nào, và đăng xuất từ xa từng phiên.</li>
+            <li>Nút <b>Đăng xuất tất cả nơi khác</b> dùng khi nghi lộ mật khẩu.</li>
+            <li>Phiên quản trị tự đăng xuất sau 8 giờ không dùng (đổi được).</li>
+          </ul></li>
+        <li><b>Nhật ký bảo mật:</b> ghi mọi lần đăng nhập, đăng nhập sai, chặn IP, tấn công bị chặn. Bấm <b>Chặn</b> ngay trên dòng nhật ký để chặn IP đó. Danh sách <b>IP đang bị chặn</b> có nút bỏ chặn.</li>
+        <li><b>Khi chạy trên web (VPS):</b>
+          <ul>
+            <li>Script cài đặt tự bật tường lửa máy chủ <b>ufw</b>, chỉ mở SSH/80/443.</li>
+            <li>Script cũng cài <b>fail2ban</b>: chặn dò mật khẩu SSH và chặn ở tầng mạng các IP mà DACOPO đã phát hiện tấn công.</li>
+            <li>Trang web gửi kèm các tiêu đề bảo mật: CSP chống chèn mã, HSTS, không cho Google lập chỉ mục trang quản trị.</li>
+          </ul></li>
+        <li><b>Lỡ tự khoá mình</b> (đổi IP, mất điện thoại, quên mật khẩu): trên máy chủ, chạy <code>reset-password</code>. Lệnh này:
+          <ul>
+            <li>đặt lại mật khẩu <code>admin</code> về <code>admin123</code>;</li>
+            <li>tắt 2 lớp của tài khoản <code>admin</code>;</li>
+            <li>bỏ giới hạn IP và bỏ chặn mọi IP.</li>
+          </ul>
+          Hoặc tạm chạy máy chủ với biến <code>DACOPO_FIREWALL_OFF=1</code>.</li>
+      </ul>
+
+      <h2 id="du-an">26. Thêm dự án / toà nhà & nhập nhanh nhiều phòng</h2>
+      <p>Toà nhà có nhiều phòng giống nhau (cùng địa chỉ, cùng chủ nhà, cùng giá điện nước) thì nhập <b>thông tin chung một lần</b>, sau đó mỗi phòng chỉ cần gõ mã, tầng, giá, diện tích.</p>
+      <ol>
+        <li>Mở menu <b>Dự án</b> → bấm <b>Thêm dự án / toà nhà</b>.</li>
+        <li>Điền thông tin chung:
+          <ul>
+            <li><b>Tên dự án</b>, loại phòng mặc định.</li>
+            <li><b>Địa chỉ</b> (số nhà, phường, quận). Dán link Google Maps vào ô vị trí để có toạ độ chính xác.</li>
+            <li><b>Chủ nhà, SĐT, hoa hồng</b> (chỉ admin & sale thấy).</li>
+            <li><b>Chi phí chung</b>: điện, nước, internet, dịch vụ, gửi xe.</li>
+            <li><b>Mặc định cho phòng mới</b>: giá, cọc, diện tích, số người.</li>
+            <li><b>Tiện ích chung</b>, <b>ảnh chung toà nhà</b> (mặt tiền, hành lang, thang máy), mô tả, video, ghi chú nội bộ.</li>
+          </ul></li>
+        <li>Bấm <b>Lưu & thêm phòng</b>. Bảng <b>Thêm phòng vào dự án</b> hiện ra.</li>
+      </ol>
+      <p><b>Các cách nhập phòng trong bảng:</b></p>
+      <ul>
+        <li><b>Tạo nhanh dãy phòng theo tầng:</b> chọn từ tầng – đến tầng, số phòng mỗi tầng, tiền tố mã (tự gợi ý từ tên dự án, VD “Toà Sunrise Văn Lang” → <code>SVL-</code>), giá, diện tích → <b>Điền vào bảng</b>. VD tầng 1–3, 3 phòng/tầng tạo <code>SVL-101 … SVL-303</code>.</li>
+        <li><b>Gõ từng dòng:</b> giá gõ tắt được <code>3tr5</code>, <code>3.5tr</code>, <code>3500k</code>. Nhấn <b>Enter</b> ở dòng cuối để thêm dòng mới (mã tự tăng, giá & diện tích chép từ dòng trên). Nút ⧉ nhân bản một dòng.</li>
+        <li><b>Dán từ Excel / Google Sheets:</b> copy các cột <i>Mã · Tầng · Giá · Diện tích · Số người · Tình trạng · Đặc điểm</i> rồi dán vào ô mã đầu tiên.</li>
+        <li>Cột <b>Đặc điểm</b> để trống thì phần mềm tự đặt (VD “Phòng trọ 28m² tầng 1 – Toà Sunrise Văn Lang”).</li>
+        <li>Mã trùng được tô đỏ. Khi bấm <b>Tạo phòng</b>, nếu có dòng lỗi thì <b>không phòng nào được tạo</b> và phần mềm báo đúng dòng cần sửa.</li>
+      </ul>
+      <p>Mỗi phòng tạo ra tự có địa chỉ, chủ nhà, hoa hồng, chi phí, tiện ích, mô tả, toạ độ và bản sao ảnh chung của dự án. Sau đó bấm vào mã phòng để thêm ảnh riêng.</p>
+      <ul>
+        <li><b>Thêm 1 phòng đầy đủ</b> (ở cuối bảng): mở form phòng đã điền sẵn thông tin chung, kèm bản sao ảnh chung.</li>
+        <li>Ở form <b>Thêm phòng</b> thường, gõ đúng tên một dự án đã có vào ô <b>Dự án / Toà nhà</b> thì các ô còn trống được tự điền từ thông tin chung.</li>
+        <li><b>Sửa thông tin dự án</b> (nút ✎ trên thẻ dự án): đổi tên, sửa địa chỉ, chủ nhà, chi phí… Tích ô <b>Cập nhật cho N phòng hiện có</b> để áp địa chỉ, chủ nhà, chi phí, hoa hồng xuống mọi phòng của dự án (giá, diện tích, ảnh, tiện ích từng phòng giữ nguyên).</li>
+        <li><b>Xoá dự án</b>: chỉ xoá thông tin chung. Phòng được giữ lại và chuyển về “Chưa gán dự án”.</li>
+      </ul>
+
+      <h2 id="di-dong">27. Dùng trên điện thoại · tiêu đề phòng · logo</h2>
+      <ul>
+        <li><b>Tiêu đề phòng ở trang sale & admin</b> là <b>mã phòng + địa chỉ</b> (VD “SVL-101 · 68 Đặng Thuỳ Trâm”). Dòng tiêu đề cũ hiện bên dưới như một <b>đặc điểm</b> của phòng (biểu tượng ✦). Trang khách vẫn dùng tiêu đề như cũ.</li>
+        <li><b>Trang khách</b> không còn gạch đầu dòng: các ký tự “•”, “-”, “–” ở đầu dòng mô tả được tự bỏ khi hiển thị (dữ liệu gốc không đổi).</li>
+        <li><b>Logo</b>: chữ <b>DACO</b> màu xanh và <b>PO</b> màu cam, không còn dấu chấm cuối. Đổi tên trang web trong Cài đặt thì 2 ký tự cuối của tên mới cũng tô cam.</li>
+        <li><b>Điện thoại:</b> mọi trang đã được kiểm tra ở màn hình 360–390px. Ô nhập chữ đủ lớn để iPhone không tự phóng to, nút và chip đủ lớn để bấm bằng ngón tay. Bảng nhập nhiều phòng vuốt ngang được.</li>
+      </ul>
+
+      <h2 id="admin-chung">28. Trang Admin chung · Quản lý dự án · Sale</h2>
+      <p>Phần mềm có <b>3 trang làm việc riêng</b>, mỗi trang có <b>phiên đăng nhập riêng</b>. Đăng nhập trang này không làm mất đăng nhập ở trang kia, nên trên cùng một máy có thể vừa mở Admin vừa mở trang sale. Riêng <b>Quản lý dự án là một web tách hẳn</b> (cổng / tên miền riêng) để nhân viên dự án <b>không bao giờ vào được trang Admin</b>.</p>
+      <table>
+        <thead><tr><th>Trang</th><th>Địa chỉ</th><th>Ai được vào</th><th>Dùng để</th></tr></thead>
+        <tbody>
+          <tr><td><b>Admin</b></td><td><code>/admin</code></td><td>Admin</td><td>Quản lý chung: tổng quan, khách liên hệ, góp ý khách hàng, đánh giá, tài khoản, nhân sự, quản lý các trang, danh mục, tiện ích, cài đặt website, bảo mật & tường lửa.</td></tr>
+          <tr><td><b>Quản lý dự án</b> (web riêng)</td><td><code>http://localhost:3001</code><br><small>Trên Internet: <code>https://duan.tencongty.vn</code></small></td><td>Admin, Quản lý dự án</td><td>Giỏ hàng phòng, dự án/toà nhà, nhắc hỏi chủ nhà, thêm phòng, trợ lý AI, nhóm Facebook, nội dung & tips cho sale, mẫu bài đăng.</td></tr>
+          <tr><td><b>Sale</b></td><td><code>/sale</code></td><td>Sale, Quản lý dự án, Admin</td><td>Lấy phòng, soạn bài và đăng vào hội nhóm.</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>Web Quản lý dự án có <b>cookie đăng nhập riêng</b> (<code>dacopo_pm</code>). Nó không đọc cookie của trang Admin hay trang Sale, nên đăng nhập / đăng xuất ở web này không ảnh hưởng các trang kia.</li>
+        <li><b>Cách đăng nhập:</b> Admin vào <b>Tài khoản → + Tạo tài khoản</b>, chọn quyền <b>Quản lý dự án</b>. Thẻ thông tin đăng nhập hiện địa chỉ web dự án (VD <code>http://localhost:3001</code>) – gửi cho nhân viên, nhân viên mở địa chỉ đó và đăng nhập bằng tên + mật khẩu được cấp.</li>
+        <li>Web Quản lý dự án <b>tách hẳn</b>: không có nút chuyển “Admin | Dự án”, không có link hay địa chỉ trang Admin – kể cả khi đăng nhập bằng tài khoản Admin. Muốn về trang Admin thì mở <code>/admin</code> trên web chính.</li>
+        <li>Từ trang Admin, Admin bấm nút <b>Dự án</b> ở góc trên menu để mở web Quản lý dự án, không phải đăng nhập lại (máy chủ cấp một mã chuyển dùng 1 lần, hết hạn sau 60 giây). Nếu Admin gõ thẳng địa chỉ web dự án thì phải đăng nhập bằng tài khoản Admin của mình.</li>
+        <li>Web Quản lý dự án <b>không có</b> trang Admin, trang Sale, web khách, và không có dữ liệu khách liên hệ, góp ý, đánh giá, tài khoản, nhân sự, bảo mật – kể cả khi đăng nhập bằng tài khoản Admin. Địa chỉ cũ <code>/quan-ly</code> tự chuyển sang web riêng.</li>
+        <li>Nhập tài khoản sale vào trang <code>/admin</code> sẽ thấy thông báo <i>“Tài khoản này là Sale – hãy đăng nhập ở trang Sale”</i> kèm nút chuyển trang. Hệ thống <b>không</b> tạo phiên đăng nhập trong trường hợp này.</li>
+        <li>Tài khoản <b>Quản lý dự án</b> nhập ở trang <code>/admin</code> sẽ bị từ chối kèm địa chỉ web Quản lý dự án. Họ không xem được khách liên hệ, góp ý, đánh giá, tài khoản, nhân sự, bảo mật. Họ chỉ sửa được phần “mẫu bài đăng” và “nhắc chủ nhà” trong cài đặt.</li>
+      </ul>
+
+      <h2 id="tai-khoan">29. Tạo & quản lý tài khoản</h2>
+      <ol>
+        <li>Trang Admin → <b>Tài khoản</b> → <b>+ Tạo tài khoản</b>.</li>
+        <li>Chọn vai trò bằng thẻ: <b>Sale</b>, <b>Quản lý dự án</b> hoặc <b>Admin</b>. Mỗi thẻ ghi rõ trang được vào.</li>
+        <li>Gõ họ tên: tên đăng nhập được gợi ý tự động (VD “Nguyễn Văn An” → <code>an.nguyen</code>). Mật khẩu có nút <b>Tạo ngẫu nhiên</b> và thanh đo độ mạnh.</li>
+        <li>Mặc định tích <b>Bắt đổi mật khẩu ở lần đăng nhập đầu</b> và <b>Tạo hồ sơ nhân sự</b>.</li>
+        <li>Lưu xong sẽ hiện <b>thẻ thông tin đăng nhập</b> (địa chỉ trang + tên + mật khẩu) với nút <b>Sao chép</b> để gửi qua Zalo cho nhân viên.</li>
+      </ol>
+      <ul>
+        <li>Bảng tài khoản cho biết: đang online (chấm xanh), lần đăng nhập cuối, số phiên, số lần nhập sai mật khẩu 7 ngày, số phút dùng web 30 ngày.</li>
+        <li>Nút <b>⋯</b>: khoá/mở khoá, <b>đăng xuất mọi thiết bị</b>, tắt 2FA, xoá. Nút <b>Lịch sử</b>: các phiên đang mở và nhật ký đăng nhập.</li>
+        <li>Đổi vai trò, khoá tài khoản hoặc đặt lại mật khẩu thì nhân viên bị <b>đăng xuất ngay</b> trên mọi máy.</li>
+      </ul>
+
+      <h2 id="nhan-su">30. Quản lý nhân sự & thời gian làm việc</h2>
+      <ul>
+        <li>Trang Admin → <b>Nhân sự</b>: hồ sơ gồm họ tên, vị trí, bộ phận/nhóm, <b>chỉ tiêu bài đăng/ngày</b>, ngày vào làm/nghỉ việc, SĐT, email, ngày sinh, CCCD, địa chỉ, người liên hệ khẩn cấp, tài khoản nhận lương, trạng thái (thử việc / chính thức / tạm nghỉ / đã nghỉ).</li>
+        <li><b>Thời gian dùng web</b> được tự ghi theo phút: chỉ tính khi tab đang mở và có thao tác trong 3 phút gần nhất, nên để máy treo không được tính.</li>
+        <li>Bảng hiện số phút hôm nay / 7 ngày / 30 ngày, số ngày làm, số bài đăng nhóm, số lần đăng nhập.</li>
+        <li>Nút <b>Chi tiết</b> mở biểu đồ 30 ngày (tách theo trang sale / quản lý / admin), bài đăng gần đây và lịch sử đăng nhập.</li>
+        <li><b>Xuất bảng chấm công</b> theo tháng ra tệp CSV, mở được bằng Excel.</li>
+        <li>Chuyển trạng thái sang <b>Đã nghỉ</b> thì tài khoản tự bị khoá. Có ô để bỏ chọn nếu muốn giữ tài khoản.</li>
+      </ul>
+
+      <h2 id="khieu-nai">31. Góp ý của khách</h2>
+      <ul>
+        <li>Khách bấm nút <b>Góp ý</b> trên thanh menu (trang <code>/gop-y</code>), hoặc link “Góp ý” ở trang Liên hệ và trang chi tiết phòng. Thanh menu web khách giờ gồm: Trang chủ · Tìm phòng · Bản đồ · Liên hệ · Góp ý. Khách chọn loại: phòng không đúng mô tả, giá/chi phí phát sinh, thái độ nhân viên, chủ nhà, tiền cọc/hoàn cọc, dịch vụ, khác. Có thể ghi mã phòng.</li>
+        <li>Gửi xong khách nhận <b>mã GY-XXXXXX</b> (mã KN- cũ vẫn tra cứu được). Khách tra cứu tình trạng bằng mã + số điện thoại và xem được phản hồi của công ty.</li>
+        <li>Trang Admin → <b>Góp ý khách hàng</b>: lọc theo trạng thái, đặt mức ưu tiên, người phụ trách, ghi chú nội bộ (khách không thấy) và <b>phản hồi cho khách</b>. Menu có số đếm góp ý mới.</li>
+        <li>Mỗi số điện thoại / máy gửi tối đa 5 góp ý mỗi giờ để chống spam. Có thể tắt form trong <b>Quản lý các trang</b>.</li>
+      </ul>
+
+      <h2 id="quan-ly-trang">32. Quản lý các trang · bảo trì</h2>
+      <ul>
+        <li>Trang Admin → <b>Quản lý các trang</b> có 4 thẻ: Web khách, Quản lý dự án, Sale, Form góp ý. Mỗi thẻ có nút mở trang và công tắc bật/tắt.</li>
+        <li><b>Bảo trì web khách</b>: khách thấy trang “Đang bảo trì” với lời nhắn bạn viết. Admin đang đăng nhập vẫn xem web bình thường để kiểm tra.</li>
+        <li><b>Tạm khoá trang sale / quản lý dự án</b>: nhân viên bị đăng xuất và không vào được cho tới khi mở lại. Admin không bị ảnh hưởng.</li>
+      </ul>
+
+      <h2 id="bang-tin">33. Bảng tin ảnh trang chủ · bộ lọc dễ nhận biết</h2>
+      <ul>
+        <li>Trang Admin → <b>Bảng tin trang chủ</b>: thay ảnh lớn ở đầu trang chủ bằng bảng tin ảnh tự chuyển (ưu đãi, dự án mới, tin tuyển dụng…). Tối đa 10 ảnh.</li>
+        <li>Mỗi ảnh có: tiêu đề, mô tả ngắn, nhãn nhỏ (VD “Ưu đãi”), link khi bấm vào và chữ trên nút. Link có thể là trang trong web (<code>/tim-phong?district=Bình Thạnh</code>), địa chỉ <code>https://…</code> hoặc số điện thoại (bấm để gọi).</li>
+        <li>Dùng nút mũi tên để đổi thứ tự, <b>Đổi ảnh</b> để thay ảnh, nút thùng rác để bỏ ảnh. Chọn thời gian tự chuyển (3–15 giây) rồi bấm <b>Lưu bảng tin</b>. Trang chủ cập nhật sau tối đa 1 phút.</li>
+        <li>Ảnh nên theo khổ dọc gần vuông <b>4:5</b>, rộng tối thiểu 1000px. Tắt bảng tin hoặc chưa có ảnh → trang chủ hiện ảnh phòng nổi bật như trước.</li>
+        <li>Khách xem: bấm mũi tên / chấm tròn, vuốt ngang trên điện thoại, hoặc phím ← →. Bảng tin tạm dừng khi rê chuột vào.</li>
+        <li><b>Bộ lọc dễ nhận biết</b>: khi chọn khu vực (Bình Thạnh, Gò Vấp…), mức giá, tiện ích… ô đã chọn được tô đậm có viền và dấu ✓, tên nhóm lọc có chấm cam. Áp dụng cho trang Tìm phòng, Bản đồ, giỏ hàng Quản lý dự án và trang Sale (cả chế độ tối).</li>
+      </ul>
+
+      <div class="cta" style="margin-top:40px"><div><h2>Sẵn sàng bắt đầu?</h2><p>Đăng nhập, mở giỏ hàng và thêm phòng đầu tiên của bạn.</p></div><a class="btn btn-accent btn-lg" href="/admin">Vào trang quản trị →</a></div>
+    </article>
+  </div>
+</main>
+<div id="footer"></div>
+<script src="/shared/js/core.js" defer></script>
+<script src="/web/src/app.js" defer></script>
+</body>
+</html>

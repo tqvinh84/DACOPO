@@ -1,0 +1,16 @@
+{
+  "name": "dacopo",
+  "version": "1.0.0",
+  "description": "DACOPO - Phần mềm quản lý & đăng tin phòng trọ, căn hộ cho thuê (chạy trên máy tính, không cần cài thư viện)",
+  "main": "server/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/server.js",
+    "test": "node --no-warnings server/tests/api.test.js",
+    "loadtest": "node --no-warnings server/tests/load.js",
+    "reset-password": "node --no-warnings server/reset-password.js"
+  }
+}
